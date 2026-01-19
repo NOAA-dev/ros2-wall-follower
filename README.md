@@ -5,6 +5,12 @@ This repository implements a **LiDAR-based wall-following algorithm** for a cust
 
 The project focuses on **geometric perception**, **reactive control**, and **controller tuning**, without relying on high-level navigation stacks such as Nav2.
 
+## 🎥 Demo Video
+
+[![Wall Follower Demo](https://img.youtube.com/vi/sGm0RywxORE/0.jpg)](https://youtu.be/sGm0RywxORE)
+
+▶ Click the image to watch the full 2-minute demonstration on YouTube.
+
 ---
 
 ## Key Features
